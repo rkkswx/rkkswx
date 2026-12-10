@@ -1,47 +1,82 @@
+<div align="center">
 
-![](https://github.com/RakaKuswanto/RakaKuswanto/blob/master/icons/header_.png)
+# Hi, I'm Raka 👋
 
-# Hello, folks! <img src="https://raw.githubusercontent.com/RakaKuswanto/RakaKuswanto/master/icons/wave.gif" width="30px">
+**Software Engineer • System Explorer • Independent Developer**
 
-I make elegantly **🌐 Website, 📑 Powerpoint Slides, 🎮 2D Games** for a living and also **Write some blogs**. 🌈    
+*Understanding how software works beneath the surface — from application internals and system architecture to debugging, reverse engineering, and practical tooling.*
 
-* 🧐   Interested in full stack. Recent focus on backend.
-* 🎓   Bachelor of Engineering in Computer Science and Engineering.
-* 💻   With 4 years' computer science and technology education.
-* ✍🏻   I write my personal thoughts on Programming, Hacking & Tech in my [Personal Blog](https://rakakuswanto.github.io/).
-
-<details>
-  <summary>Some other achievements about me</summary>
-  <br>
-
-<p align="center">
-<a href= "https://api.au.badgr.io/public/assertions/gP2l436pQJStDTZDSSOF5g?identity__email=raka.kuswanto%40gmail.com"><img src="https://github.com/RakaKuswanto/RakaKuswanto/blob/master/icons/hacktober.png" height="100" width="100"/></a>
+<p>
+  <a href="https://github.com/rkkswx">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/raka-kuswanto-08448b136/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/>
+  </a>
+  <a href="https://rkkswx.github.io/">
+    <img src="https://img.shields.io/badge/Website-2563EB?style=for-the-badge" alt="Website"/>
+  </a>
 </p>
 
-* 👑   Some GitHub statistical reports:
-
-<p align="center">
-<img align="center" src="https://github-readme-stats.vercel.app/api?username=RakaKuswanto&show_icons=true&count_private=true&include_all_commits=true&line_height=21&theme=blueberry" alt="Raka's Github Stats" /></br></br>
-<img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RakaKuswanto&hide_langs_below=1&theme=blueberry&line_height=27&layout=compact" /></br></br>
-<img align="center" src="https://github-profile-trophy.vercel.app/?username=RakaKuswanto&row=2&column=3&theme=gruvbox" alt="Raka's Github Trophy" />
-</p>
-
-</details>
-  
-<hr>
-<p align="center">
-  <i>Take a look at my repositories and let's get in touch!</i>
-
-<p align="center">
-<a href= "https://github.com/RakaKuswanto/"><img src="https://img.icons8.com/material-outlined/27/000000/ball-point-pen.png"/></a>
-<a href= "https://www.linkedin.com/in/raka-kuswanto-08448b136/"><img src="https://img.icons8.com/material-outlined/30/000000/linkedin.png"/></a>
-<a href= "https://rakakuswanto.github.io/"><img src="https://img.icons8.com/material-outlined/27/000000/geography.png"/></a>
-</p>
-
-<p  align="center">
-<img src="https://visitor-badge.laobi.icu/badge?page_id=RakaKuswanto.RakaKuswanto" alt="visitor badge"/>       
-</p>
-
-</p>
+</div>
 
 ---
+
+### 🧑‍💻 About Me
+
+- 💻 Focused on **Software Engineering**, **System Internals**, and **Backend Development**.
+- 🔍 Exploring **Reverse Engineering**, **Debugging**, **DLL Injection**, and **Runtime Analysis**.
+- 🧩 Building **developer tools**, **system utilities**, and **open-source projects**.
+- 🛠️ Experienced in maintaining and modernizing legacy codebases — from **VB6** and **.NET Framework** to **modern .NET**.
+- 🚀 Continuously experimenting and turning technical curiosity into working software.
+
+---
+
+### 🧰 Tech Stack
+
+**Languages**
+
+[https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white]
+[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black]
+[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white]
+[https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge]
+[https://img.shields.io/badge/VB6-5C2D91?style=for-the-badge]
+
+**Frameworks & Platforms**
+
+[https://img.shields.io/badge/.NET_%2F_ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white]
+[https://img.shields.io/badge/WPF-0078D4?style=for-the-badge]
+[https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white]
+[https://img.shields.io/badge/Web_Technologies-E34F26?style=for-the-badge]
+
+---
+
+### 🎯 Focus Areas
+
+| Engineering & Architecture | Low-Level & Security |
+| :--- | :--- |
+| Backend Engineering | Reverse Engineering |
+| System Internals | Software Debugging & Instrumentation |
+| Open Source Development | Application Security |
+
+---
+
+<details>
+  <summary><b>📊 GitHub Statistics</b></summary>
+  <br/>
+  <p align="center">
+    <img src="https://github-readme-stats.vercel.app/api?username=rkkswx&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true" alt="Raka's GitHub Stats"/>
+    <br/><br/>
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rkkswx&theme=tokyonight&layout=compact&hide_border=true" alt="Top Languages"/>
+    <br/><br/>
+    <img src="https://github-profile-trophy.vercel.app/?username=rkkswx&row=2&column=3&theme=tokyonight&no-frame=true" alt="GitHub Trophies"/>
+  </p>
+</details>
+
+---
+
+<div align="center">
+  <i>"Understand how things work. Build what doesn't exist. Keep experimenting."</i>
+  <br/><br/>
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=rkkswx.rkkswx" alt="Profile Visitors"/>
+</div>
